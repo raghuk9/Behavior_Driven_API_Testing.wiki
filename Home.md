@@ -18,8 +18,8 @@ _Courtesy Balaji Ramamurthy_
 6. Double click Shopping, click play button, you should now see a moving cube in Soap UI window with a status called running on port 5555.
 7. Go back to eclipse project, find config.properties and update your JMeter install directory there. Example: JMETER_HOME=C:/Jmeter/apache-jmeter-3.1
 8. In the Jmx folder you will find 2 files with names AddingToGuestCartScenario.jmx, WishlistScenario.jmx, catId.csv. Get their absolute paths.
-9. Find the file AddingToGuestCart.java and update the value of JMX_FILE_LOCATION to absolute path of AddingToGuestCartScenario.jmx
-10. Find the file WishlistScenario.java and update the value of JMX_FILE_LOCATION to absolute path of WishlistScenario.jmx
+9. Update the value of JMX_FILE_LOCATION in the /com.photon.bdd/src/test/java/com/test/AddingToGuestCart.java to absolute path of AddingToGuestCartScenario.jmx
+10. Update the value of JMX_FILE_LOCATION in the /com.photon.bdd/src/test/java/com/test/WishlistScenario.java to absolute path of WishlistScenario.jmx
 11. Open the Jmx files and update them with the absolute path of catId.csv
 12. Perform "mvn clean verify"
 13. Report to me what your results are.# 

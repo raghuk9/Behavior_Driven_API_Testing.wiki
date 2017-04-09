@@ -11,9 +11,9 @@ _Courtesy Balaji Ramamurthy_
 
 ## Steps:
 1. Create a new workspace in eclipse
-2. Download, extract the contents of the zip file in the gdrive https://drive.google.com/open?id=0ByQdu8b3vz5GN0lwbHFrcDRIN28 to a folder in your hard disk
+2. Using Git GUI download the latest version of this project from Github and save it locally.
 3. Import the project that was extracted to your newly created workspace
-4. Perform a Maven Update
+4. Perform a Maven Update (In Eclipse, right click on the project. Select Maven --> Update Project)
 5. Import the BDD*.xml file in Soap UI
 6. Double click Shopping, click play button, you should now see a moving cube in Soap UI window with a status called running on port 5555.
 7. Go back to eclipse project, find config.properties and update your JMeter install directory there. Example: JMETER_HOME=C:/Jmeter/apache-jmeter-3.1
